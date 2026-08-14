@@ -8,10 +8,10 @@ Given enough turns, a knight on a standard 8x8 chess board can move from any squ
 
 ```mermaid
 graph TD
-    A((A)) --> C((C))
-    A((A)) --> B((B))
-    B((B)) --> C((C))
-    B((B)) --> E((E))
+    A((A)) --- C((C))
+    A((A)) --- B((B))
+    B((B)) --- C((C))
+    B((B)) --- E((E))
 ```
 
 The above diagram is a graph. For now, let's suppose it is an undirected graph. it contains:
