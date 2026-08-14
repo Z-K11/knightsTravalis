@@ -6,9 +6,9 @@ Given enough turns, a knight on a standard 8x8 chess board can move from any squ
 
 ## Graphs
 
-(A)**\_\_\_**(B)
-|
-|
-|
-|
-(C)
+```mermaid
+graph TD
+    A((A)) --> C((C))
+    A((A)) --> B((B))
+    B((B)) --> E((E))
+```
