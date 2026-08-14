@@ -1,0 +1,14 @@
+# Knights Travalis
+
+### A bit of overview of the problem
+
+Given enough turns, a knight on a standard 8x8 chess board can move from any square to any other square. Its basic move is two steps forward and one step to the side or one step forward and two steps to the side. It can face any direction. Each square on the board is a node (or vertex). A knight’s valid moves from any square represent the edges (or connections) between the vertices. Thus, the problem of finding the shortest path for the knight’s movement becomes a graph traversal problem. The goal is to traverse the graph (the chessboard) to find the shortest route between two nodes (the start and end positions).
+
+## Graphs
+
+(A)**\_\_\_**(B)
+|
+|
+|
+|
+(C)
