@@ -20,6 +20,12 @@ The above diagram is a graph. For now, let's suppose it is an undirected graph. 
 
 2. Edges (or Edge).
 
+3. Paths (or Path).
+
+4. Cycles (or cycle).
+
+5. Weights (or weight).
+
 #### Vertex
 
 In the above drawn graph we have 4 vertices.
@@ -50,3 +56,9 @@ Now you know that **(A)** has a relationship with **(B)** and **(C)** but not **
 #### Cycle
 
 When a path goes from a particular vertex back to itself. It is called a cycle for example in our graph a cycle froms from A-> B-> C->A
+
+#### Weights
+
+If we give a numerical value to an edge, that numerical value is called a weight and a graph which has weights is called a weighted graph. The above graph is not a weighted graph.
+
+_This was just a brief intro to graphs for a detailed study visit_ [Khan Academy](https://www.khanacademy.org/computing/computer-science/algorithms/graph-representation/a/describing-graphs)
