@@ -12,3 +12,18 @@ graph TD
     A((A)) --> B((B))
     B((B)) --> E((E))
 ```
+
+The above diagram is a graph for now let's suppose it is a undirected. it contains:
+
+1. Vertex (or vertices for plural).
+
+2. Edge (or edges).
+
+#### Vertex
+
+In the above drawn graph we have 4 vertices.
+
+- A.
+- B.
+- C.
+- E.
