@@ -27,3 +27,17 @@ In the above drawn graph we have 4 vertices.
 - B.
 - C.
 - E.
+
+So, Each node is called a vertex. Nodes may or may not have relations with each other and for a undirected graph the relations are both ways.
+
+#### Edge
+
+In the above drawn graph we have 3 edges. these are the edges between :
+
+- A and B.
+- A and C.
+- B and E.
+
+This tells us that **(A)** knows **(B)** and **(B)** knows **(A)**, **(A)** also knows **(C)** and **(C)** knows **(A)** and finally **(B)** also knows **(E)** and **(E)** knows **(B)**. It is important to understand that if a node knows another node that node will also know the earlier node because the graph is undirected relationships go both ways.
+
+An edge connecting vertices **(A)** and **(B)** is denoted by the pair (A,B). In an undirected graph an edge between two vertices is **Incident** on the two vertices and the vertices connect by an edge are said to be **adjacent** or **neighbors**. The number of edges incident on a vertex is called the degree of the vertex
