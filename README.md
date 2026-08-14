@@ -41,3 +41,7 @@ In the above drawn graph we have 3 edges. these are the edges between :
 This tells us that **(A)** knows **(B)** and **(B)** knows **(A)**, **(A)** also knows **(C)** and **(C)** knows **(A)** and finally **(B)** also knows **(E)** and **(E)** knows **(B)**. It is important to understand that if a node knows another node that node will also know the earlier node because the graph is undirected relationships go both ways.
 
 An edge connecting vertices **(A)** and **(B)** is denoted by the pair (A,B). In an undirected graph an edge between two vertices is **Incident** on the two vertices and the vertices connect by an edge are said to be **adjacent** or **neighbors**. The number of edges incident on a vertex is called the degree of the vertex
+
+#### Path
+
+Now you know that **(A)** has a relationship with **(B)** and **(C)** but not **(E)**. So what do we do ? if we wanted to go from **(E)** to **(A)** ? If you guessed that **(B)** can help. Congratulations you guesed right wee can see that there E and A are both connected to B by edges and that is what we call a **Path** and in this case the path between A and E is also the **shortest path**. A path is defined as a connection between 2 vertices connect by n edges or in this case it is 2 vertices connected by 2 edges. Shortest path is one which has the least number of edges
