@@ -14,7 +14,7 @@ export function knightMoves(start, end) {
   visited.add(`${start[0]},${start[1]}`);
   while (moves.length) {
     let [r, c, steps, pathSoFar] = moves.shift();
-    if (r == end[0] && c == end[1]) return pathSoFar;
+    if (r == end[0] && c == end[1]) return [pathSoFar, steps];
     for (let [dx, dy] of moveSet) {
       const nr = r + dx,
         nc = c + dy;
