@@ -1,6 +1,3 @@
 import { knightMoves } from './knightsTravalis.js';
-try {
-  knightMoves([10, 0], [0, 0]);
-} catch (e) {
-  console.log(e);
-}
+let shortestPath = knightMoves([0, 0], [4, 2]);
+console.log(shortestPath);
